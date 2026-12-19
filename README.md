@@ -1,5 +1,11 @@
 # بلاغات
 
+![Python](https://img.shields.io/badge/Python-3.9+-3776AB?logo=python&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white) ![Gradio](https://img.shields.io/badge/Gradio-F97316?logo=gradio&logoColor=white) ![License](https://img.shields.io/badge/License-MIT-green)
+
+🥉 **المركز الثالث** في هاكاثون «أساسيات الذكاء الاصطناعي» · مبادرة قامات × إترا
+
+<p align="center"><img src="docs/screenshot.png" alt="بلاغات" width="760"></p>
+
 البلاغات توصل الأمانة بالآلاف، وبلاغ عن سلك كهرب مكشوف ممكن يضيع بينها.
 «بلاغات» يقرأ البلاغ ويقرر:
 1. **القسم:** واحد من 7 أقسام (الطرق والحفريات، الإنارة، النظافة، المياه والصرف، الحدائق والأرصفة، المخالفات والتشوه البصري، خارج الاختصاص).
