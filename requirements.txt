@@ -1,0 +1,10 @@
+# Works on Python 3.9+ (macOS system Python included)
+gradio>=4.44.1
+huggingface_hub<1.0 ; python_version < "3.10"
+pydantic<2.11 ; python_version < "3.10"
+scikit-learn>=1.3
+pandas>=1.5
+numpy
+joblib
+requests
+python-dotenv

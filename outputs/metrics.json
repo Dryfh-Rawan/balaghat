@@ -1,0 +1,238 @@
+{
+  "thresholds": {
+    "dept_conf": 0.65,
+    "urgent_ml": 0.9,
+    "urgent_review": 0.9
+  },
+  "costs": {
+    "missed_urgent": 10.0,
+    "false_urgent": 1.0,
+    "wrong_dept": 2.0,
+    "human_review": 0.5
+  },
+  "dev": {
+    "set": "dev",
+    "n": 124,
+    "dept_accuracy": 0.984,
+    "dept_macro_f1": 0.987,
+    "urgent_recall": 1.0,
+    "urgent_precision": 1.0,
+    "urgent_f1": 1.0,
+    "auto_rate": 1.0,
+    "auto_dept_accuracy": 0.984,
+    "cost": 4.0,
+    "cost_all_auto": 4.0,
+    "cost_all_human": 62.0
+  },
+  "grouped_cv": {
+    "set": "grouped_cv_unseen_templates",
+    "n": 620,
+    "dept_accuracy": 0.94,
+    "dept_macro_f1": 0.944,
+    "urgent_recall": 1.0,
+    "urgent_precision": 1.0,
+    "urgent_f1": 1.0,
+    "auto_rate": 0.898,
+    "auto_dept_accuracy": 1.0,
+    "cost": 31.5,
+    "cost_all_auto": 74.0,
+    "cost_all_human": 310.0
+  },
+  "urgency_ablation_dev": {
+    "ml_only@0.5": 0.892,
+    "rules_only": 1.0,
+    "hybrid": 1.0
+  },
+  "dev_confusion": {
+    "labels": [
+      "الإنارة",
+      "الحدائق والأرصفة",
+      "الطرق والحفريات",
+      "المخالفات والتشوه البصري",
+      "المياه والصرف",
+      "النظافة",
+      "خارج الاختصاص"
+    ],
+    "matrix": [
+      [
+        26,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        11,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        21,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        13,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        20,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        23,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8
+      ]
+    ]
+  },
+  "threshold_curve": [
+    {
+      "dept_conf": 0.0,
+      "cost": 74.0,
+      "auto_rate": 1.0
+    },
+    {
+      "dept_conf": 0.05,
+      "cost": 74.0,
+      "auto_rate": 1.0
+    },
+    {
+      "dept_conf": 0.1,
+      "cost": 74.0,
+      "auto_rate": 1.0
+    },
+    {
+      "dept_conf": 0.15,
+      "cost": 74.0,
+      "auto_rate": 1.0
+    },
+    {
+      "dept_conf": 0.2,
+      "cost": 80.0,
+      "auto_rate": 0.981
+    },
+    {
+      "dept_conf": 0.25,
+      "cost": 80.5,
+      "auto_rate": 0.979
+    },
+    {
+      "dept_conf": 0.3,
+      "cost": 80.5,
+      "auto_rate": 0.979
+    },
+    {
+      "dept_conf": 0.35,
+      "cost": 80.5,
+      "auto_rate": 0.979
+    },
+    {
+      "dept_conf": 0.4,
+      "cost": 80.5,
+      "auto_rate": 0.979
+    },
+    {
+      "dept_conf": 0.45,
+      "cost": 80.5,
+      "auto_rate": 0.979
+    },
+    {
+      "dept_conf": 0.5,
+      "cost": 53.5,
+      "auto_rate": 0.95
+    },
+    {
+      "dept_conf": 0.55,
+      "cost": 53.5,
+      "auto_rate": 0.95
+    },
+    {
+      "dept_conf": 0.6,
+      "cost": 40.0,
+      "auto_rate": 0.935
+    },
+    {
+      "dept_conf": 0.65,
+      "cost": 31.5,
+      "auto_rate": 0.898
+    },
+    {
+      "dept_conf": 0.7,
+      "cost": 37.0,
+      "auto_rate": 0.881
+    },
+    {
+      "dept_conf": 0.75,
+      "cost": 37.0,
+      "auto_rate": 0.881
+    },
+    {
+      "dept_conf": 0.8,
+      "cost": 37.0,
+      "auto_rate": 0.881
+    },
+    {
+      "dept_conf": 0.85,
+      "cost": 37.0,
+      "auto_rate": 0.881
+    },
+    {
+      "dept_conf": 0.9,
+      "cost": 37.0,
+      "auto_rate": 0.881
+    },
+    {
+      "dept_conf": 0.95,
+      "cost": 37.0,
+      "auto_rate": 0.881
+    }
+  ],
+  "test": {
+    "n": 155,
+    "auto_rate": 0.981,
+    "urgent_rate": 0.239,
+    "dept_counts": {
+      "النظافة": 33,
+      "الطرق والحفريات": 30,
+      "المياه والصرف": 28,
+      "الإنارة": 21,
+      "الحدائق والأرصفة": 16,
+      "خارج الاختصاص": 16,
+      "المخالفات والتشوه البصري": 11
+    }
+  }
+}

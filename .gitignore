@@ -1,0 +1,14 @@
+# أسرار
+.env
+.env.*
+!.env.example
+
+# محلي
+data/local.db
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+.gradio/
